@@ -38,7 +38,7 @@ Which products and markets drive most of the spend, and therefore deserve the mo
 ## Files
 
 - `procurement-spend-dashboard.pbix`: the dashboard (open in Power BI Desktop)
-- `data/Procurement_Spend_ABC_Analysis.xlsx`: the data it loads
+- `Data/Procurement_Spend_ABC_Analysis.xlsx`: the data it loads
 - `dashboard.png`: screenshot
 
 ## Tools
