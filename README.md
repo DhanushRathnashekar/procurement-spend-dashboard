@@ -40,7 +40,11 @@ Which products and markets drive most of the spend, and therefore deserve the mo
 - `procurement-spend-dashboard.pbix`: the dashboard (open in Power BI Desktop)
 - `Data/Procurement_Spend_ABC_Analysis.xlsx`: the data it loads
 - `dashboard.png`: screenshot
+- `REPORT.md`: the written ABC analysis with procurement recommendations
 
 ## Tools
 
 Power BI Desktop, DAX, Excel, Python (data preparation)
+## Related projects
+
+Part of my supply chain analytics portfolio: [vendor performance warehouse](https://github.com/DhanushRathnashekar/vendor-performance-warehouse) (SQL), [vendor performance dashboard](https://github.com/DhanushRathnashekar/vendor-performance-dashboard) (Power BI), [demand forecasting](https://github.com/DhanushRathnashekar/demand-forecasting) (Python).
