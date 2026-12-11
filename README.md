@@ -2,6 +2,8 @@
 
 An interactive Power BI dashboard that classifies a product catalogue and its markets by spend using ABC (Pareto) analysis, so procurement teams can see where to focus sourcing effort.
 
+*Completed as an assigned analysis task during my volunteer Supply Chain Analyst role at Community Dreams Foundation (Oct 2025 – Oct 2026).*
+
 ![Dashboard](dashboard.png)
 
 ## Business question
